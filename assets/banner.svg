@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="android-agent-skills banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0B3B2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3DDC84"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="1060" cy="70" r="140" fill="#3DDC84" fill-opacity="0.08"/>
+  <circle cx="140" cy="280" r="130" fill="#60A5FA" fill-opacity="0.08"/>
+
+  <!-- Android Robot Minimal Emblem -->
+  <g transform="translate(86, 86)">
+    <rect x="0" y="0" width="136" height="136" rx="28" fill="#132238" stroke="#3DDC84" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M44 58 C44 42 92 42 92 58 L92 78 L44 78 Z" fill="#3DDC84"/>
+    <line x1="52" y1="45" x2="43" y2="33" stroke="#3DDC84" stroke-width="4" stroke-linecap="round"/>
+    <line x1="84" y1="45" x2="93" y2="33" stroke="#3DDC84" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="57" cy="58" r="3.5" fill="#0B1220"/>
+    <circle cx="79" cy="58" r="3.5" fill="#0B1220"/>
+    <rect x="44" y="84" width="48" height="22" rx="6" fill="#60A5FA" fill-opacity="0.9"/>
+    <text x="68" y="99" text-anchor="middle" fill="#0B1220" font-family="monospace" font-size="13" font-weight="700">AI</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="260" y="136" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800">
+    android-agent-skills
+  </text>
+  <rect x="260" y="152" width="420" height="4" rx="2" fill="url(#accent)"/>
+  <text x="260" y="190" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22">
+    Production-ready Android skills &amp; static auditor for AI coding agents
+  </text>
+
+  <!-- Agent Pills -->
+  <g transform="translate(260, 220)" font-family="monospace" font-size="15" font-weight="600">
+    <rect x="0" y="0" width="96" height="34" rx="17" fill="#1E293B" stroke="#3DDC84" stroke-opacity="0.5"/>
+    <text x="48" y="22" text-anchor="middle" fill="#3DDC84">Codex</text>
+
+    <rect x="110" y="0" width="140" height="34" rx="17" fill="#1E293B" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="180" y="22" text-anchor="middle" fill="#93C5FD">Claude Code</text>
+
+    <rect x="264" y="0" width="102" height="34" rx="17" fill="#1E293B" stroke="#A78BFA" stroke-opacity="0.5"/>
+    <text x="315" y="22" text-anchor="middle" fill="#C4B5FD">Cursor</text>
+
+    <rect x="380" y="0" width="132" height="34" rx="17" fill="#1E293B" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="446" y="22" text-anchor="middle" fill="#6EE7B7">Gemini CLI</text>
+
+    <rect x="526" y="0" width="150" height="34" rx="17" fill="#1E293B" stroke="#FBBF24" stroke-opacity="0.5"/>
+    <text x="601" y="22" text-anchor="middle" fill="#FDE68A">Zero Deps CLI</text>
+  </g>
+</svg>
